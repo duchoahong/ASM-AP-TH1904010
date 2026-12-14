@@ -1,0 +1,100 @@
+
+# ==========================================
+# .NET Build Artifacts
+# ==========================================
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]ny[Cc][Pp][Uu]/
+
+# ==========================================
+# Visual Studio
+# ==========================================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.rsuser
+*.sln.ide
+
+# ==========================================
+# Visual Studio Code
+# ==========================================
+.vscode/
+
+# ==========================================
+# Rider / JetBrains
+# ==========================================
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+# ==========================================
+# NuGet
+# ==========================================
+*.nupkg
+*.snupkg
+.nuget/packages/
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+logs/
+Log/
+
+# ==========================================
+# OS generated files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Environment & Secrets
+# ==========================================
+.env
+.env.*
+!.env.example
+appsettings.*.json
+!appsettings.json
+!appsettings.Development.json.example
+
+# User-specific settings
+secrets.json
+
+# ==========================================
+# Test Results
+# ==========================================
+[Tt]est[Rr]esult*/
+*.trx
+coverage/
+coverage.*
+
+# ==========================================
+# Publish & Deployment
+# ==========================================
+publish/
+Publish/
+*.publishsettings
+
+# ==========================================
+# Temporary files
+# ==========================================
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# ==========================================
+# Database files (if generated locally)
+# ==========================================
+*.mdf
+*.ldf
+*.sqlite
+*.db
